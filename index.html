@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Disco House Club</title>
   <meta name="description" content="Disco House Club: a playlist curator for Disco House, Filter House, Funky House and French House.">
-  <meta name="theme-color" content="#140a1f">
+  <meta name="theme-color" content="#140e08">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&display=swap" rel="stylesheet">
@@ -13,39 +13,147 @@
 </head>
 <body>
 
-  <header>
+  <header class="site-header">
     <div class="wrap nav">
-      <a href="#top" class="logo">Disco House Club</a>
-      <ul class="nav-links">
-        <li><a href="#community">Community</a></li>
-      </ul>
+      <a href="#top" class="logo"><img class="logo-img" src="img/logo.png" alt="Disco House Club"></a>
+      <nav aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="featured-artists.html">Featured Artists</a></li>
+          <li><a href="release-of-the-week.html">Release of the Week</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
   <main id="top">
 
-    <div class="hero">
-      <div class="wrap">
-        <h1>Welcome to the <span>Disco House Club!</span></h1>
-        <!-- Temporary tagline: replace when the site is ready -->
-        <p class="tagline">Our website is currently in the making, stay tuned for updates!</p>
-        <div class="actions">
-          <a class="btn" href="https://open.spotify.com/playlist/3DUH9P5B8Nqr1DI0f3uWTO" target="_blank" rel="noopener">Check out our Funky House playlist on Spotify!</a>
-          <a class="btn btn-outline" href="https://discord.gg/zY4EbbHy3g" target="_blank" rel="noopener">Discord Server</a>
-        </div>
-      </div>
-    </div>
+    <div class="wrap dashboard">
 
-    <section id="community" class="community">
-      <div class="wrap">
-        <ul class="community-links">
-          <li><a href="https://www.instagram.com/stokholmdisko/" target="_blank" rel="noopener">Instagram</a></li>
-          <li><a href="https://discord.gg/zY4EbbHy3g" target="_blank" rel="noopener">Discord</a></li>
-        </ul>
+      <div class="col">
+
+        <!-- Featured posts -->
+        <article class="card featured" id="news">
+          <header class="card-head">
+            <h2>Featured Posts</h2>
+          </header>
+          <div class="panel post">
+
+            <!-- Slide 1: website banner (not a post, so no read button) -->
+            <div class="slide slide-hero active">
+              <div class="post-body">
+                <p class="post-label">Welcome</p>
+                <h3 class="post-title">Website is opening soon</h3>
+                <p class="post-desc">The perfect place for Disco, Filter &amp; Funky House is coming soon!</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: placeholder post -->
+            <div class="slide">
+              <div class="post-body">
+                <p class="post-label">Coming soon</p>
+                <h3 class="post-title">Post title</h3>
+                <p class="post-desc">Short description</p>
+                <a class="btn btn-read" href="news.html">Read &rarr;</a>
+              </div>
+            </div>
+
+            <!-- Slide 3: placeholder post -->
+            <div class="slide">
+              <div class="post-body">
+                <p class="post-label">Coming soon</p>
+                <h3 class="post-title">Post title</h3>
+                <p class="post-desc">Short description</p>
+                <a class="btn btn-read" href="news.html">Read &rarr;</a>
+              </div>
+            </div>
+
+            <div class="dots">
+              <button type="button" class="dot active" aria-label="Show slide 1"></button>
+              <button type="button" class="dot" aria-label="Show slide 2"></button>
+              <button type="button" class="dot" aria-label="Show slide 3"></button>
+            </div>
+          </div>
+        </article>
+
       </div>
-    </section>
+
+      <div class="col">
+
+        <!-- Spotify playlist -->
+        <section class="card playlist">
+          <div class="embed-frame">
+            <iframe
+              src="https://open.spotify.com/embed/playlist/3DUH9P5B8Nqr1DI0f3uWTO?utm_source=generator&theme=0"
+              title="Disco House Club playlist on Spotify"
+              loading="lazy"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              allowfullscreen></iframe>
+          </div>
+        </section>
+
+        <!-- Latest releases -->
+        <section class="card releases" id="release-of-the-week">
+          <header class="card-head">
+            <h2>Latest Releases</h2>
+            <a href="release-of-the-week.html" class="view-all">View all</a>
+          </header>
+          <div class="tiles">
+            <div class="tile"><span>Coming soon</span></div>
+            <div class="tile"><span>Coming soon</span></div>
+            <div class="tile"><span>Coming soon</span></div>
+            <div class="tile"><span>Coming soon</span></div>
+            <div class="tile"><span>Coming soon</span></div>
+            <div class="tile"><span>Coming soon</span></div>
+            <div class="tile"><span>Coming soon</span></div>
+            <div class="tile"><span>Coming soon</span></div>
+          </div>
+        </section>
+
+      </div>
+
+    </div>
 
   </main>
 
+  <footer class="site-footer" id="about">
+    <div class="wrap footer-inner">
+      <ul class="community-links">
+        <li><a href="https://www.instagram.com/stokholmdisko/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://discord.gg/zY4EbbHy3g" target="_blank" rel="noopener">Discord</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    // Featured post slider: switches slides with the dots and advances every 7 seconds
+    (function () {
+      var slides = document.querySelectorAll('.featured .slide');
+      var dots = document.querySelectorAll('.featured .dot');
+      var current = 0;
+      var timer;
+
+      function show(n) {
+        current = n;
+        slides.forEach(function (s, k) { s.classList.toggle('active', k === n); });
+        dots.forEach(function (d, k) { d.classList.toggle('active', k === n); });
+      }
+
+      function restart() {
+        clearInterval(timer);
+        timer = setInterval(function () {
+          show((current + 1) % slides.length);
+        }, 7000);
+      }
+
+      dots.forEach(function (d, k) {
+        d.addEventListener('click', function () { show(k); restart(); });
+      });
+
+      restart();
+    })();
+  </script>
 </body>
 </html>
