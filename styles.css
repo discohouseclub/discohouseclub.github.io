@@ -307,7 +307,7 @@ main {
   transform: translateY(-2px);
 }
 
-/* "Read →" as a plain text link, like the artist sites */
+/* "Read â†’" as a plain text link, like the artist sites */
 .btn-read {
   margin-top: 20px;
   padding: 0;
