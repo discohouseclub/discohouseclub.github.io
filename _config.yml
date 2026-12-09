@@ -16,3 +16,6 @@ defaults:
 collections:
   releases:
     output: false
+
+# name shown in the byline of every post
+author: "Disco House Club"
