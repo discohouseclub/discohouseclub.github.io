@@ -9,7 +9,7 @@ description: "Disco House Club: music and stories for Disco House, Filter House,
   {% for post in site.posts limit:4 %}
     <a class="slide{% if forloop.first %} on{% endif %}" href="{{ post.url }}">
       <span class="slidebg" style="{{ post.thumb_style }}"></span>
-      <div class="slideinner"><div class="kicker">{{ post.section }}</div><h2>{{ post.title }}</h2><p>{{ post.standfirst }}</p><span class="herobtn">Read article &rarr;</span></div>
+      <div class="slideinner"><div class="kicker">{{ post.section }}</div><h2>{{ post.title }}</h2><p>{{ post.standfirst }}</p><span class="herobtn">Read</span></div>
     </a>
   {% endfor %}
     <div class="dots">{% for post in site.posts limit:4 %}<button class="dot{% if forloop.first %} on{% endif %}" data-i="{{ forloop.index0 }}" aria-label="Slide {{ forloop.index }}"></button>{% endfor %}</div>
