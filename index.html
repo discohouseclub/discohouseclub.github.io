@@ -14,12 +14,6 @@ description: "Disco House Club: music and stories for Disco House, Filter House,
   {% endfor %}
     <div class="dots">{% for post in site.posts limit:4 %}<button class="dot{% if forloop.first %} on{% endif %}" data-i="{{ forloop.index0 }}" aria-label="Slide {{ forloop.index }}"></button>{% endfor %}</div>
   </div>
-  <div class="tiles">
-  {% for post in site.posts offset:4 limit:4 %}
-    <a class="tile" href="{{ post.url }}"><div class="tileart" style="{{ post.thumb_style }}"><span class="chip">{{ post.section }}</span></div>
-    <div class="tilebody"><h3>{{ post.title }}</h3><p>{{ post.standfirst }}</p></div></a>
-  {% endfor %}
-  </div>
 </div>
 
 <div class="panels">
