@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<main class="wrap">
+<article class="article">
+<a class="back" href="{% if page.section == 'Features' %}features.html{% else %}news.html{% endif %}">&larr; {{ page.section }}</a>
+<div class="kicker">{{ page.section }}</div>
+<h1>{{ page.title }}</h1>
+<p class="standfirst">{{ page.standfirst }}</p>
+<div class="byline"><span class="avatar"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.6"/><path d="M4.6 20a7.6 7.6 0 0 1 14.8 0"/></svg></span><span class="who">Patrick</span><span class="when">{{ page.date | date: "%-d %B %Y" }}</span></div>
+<div class="prose">
+{{ content }}
+</div>
+</article>
+</main>

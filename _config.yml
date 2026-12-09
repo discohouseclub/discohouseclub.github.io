@@ -1,0 +1,14 @@
+title: Disco House Club
+description: "Disco House Club: music and stories for Disco House, Filter House, Funky House and French House."
+exclude:
+  - README.md
+  - templates
+kramdown:
+  input: GFM
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      permalink: "/:title.html"
