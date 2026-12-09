@@ -247,7 +247,7 @@ body.home main.wrap{max-width:1560px;padding-left:18px;padding-right:18px;paddin
 .slidebg{
   position:absolute;inset:0;z-index:0;
   background-size:cover;background-position:center;
-  filter:brightness(.58) contrast(1.08) saturate(.85);
+  filter:brightness(.58) contrast(1.08);
 }
 /* photos vary wildly in brightness and colour; this pass makes any of them
    sit consistently under the headline */
@@ -1270,3 +1270,6 @@ body.roster .grid > *{min-width:0}
 .bar{flex-direction:column;justify-content:center;align-items:center;gap:10px}
 .brandlink{justify-content:center}
 nav#nav{justify-content:center;flex-wrap:wrap}
+
+/* the banner photos keep their own colour: no grey tint over them */
+.slide::after{display:none}
