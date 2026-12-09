@@ -1281,4 +1281,4 @@ nav#nav{justify-content:center;flex-wrap:wrap}
 /* release of the week: a narrower column on the homepage, cover fills it */
 .panels{grid-template-columns:0.8fr 1.2fr 1.2fr}
 @media(max-width:1180px){.panels{grid-template-columns:1fr 1fr}}
-.sotwpanel .sleeve{max-width:none}
+.sotwpanel .sleeve{max-width:220px}
