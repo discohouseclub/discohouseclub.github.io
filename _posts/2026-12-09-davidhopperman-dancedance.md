@@ -1,8 +1,8 @@
 ---
-layout: feature
+layout: post
 title: 'David Hopperman Brings pure Disco House Heat with "Dance Dance" on Black Jack Records'
 date: 2026-12-09 13:48:07 +0000
-section: "News"
+section: "Features"
 standfirst: "French producer David Hopperman gives Chic's Disco classic a sunny funky house makeover on Black Jack Records, out December 18th."
 description: "Hopperman's funky rework of a Chic classic lands on Black Jack Records on December 18th."
 thumb_style: "background-image:url(images/dancedance.jpeg);"
