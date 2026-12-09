@@ -12,3 +12,7 @@ defaults:
     values:
       layout: "post"
       permalink: "/:title.html"
+
+collections:
+  releases:
+    output: false
