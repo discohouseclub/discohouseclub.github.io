@@ -4,7 +4,7 @@ title: "News"
 description: "News and stories from the disco house, filter house, funky house and French house scene."
 ---
 <main class="wrap">
-<div class="phead"><div class="kicker">News</div><h1>News</h1><p>News and stories from the disco house, filter house, funky house and French house scene.</p></div>
+<div class="phead"><h1>News</h1><p>News and stories from the disco house, filter house, funky house and French house scene.</p></div>
 <div class="grid g3">
 {% for post in site.posts %}{% if post.section == "News" %}
 <a class="card thumbcard" href="{{ post.url }}"><div class="thumb" style="{{ post.thumb_style }}"></div><div class="cardbody"><h3>{{ post.title }}</h3><p>{{ post.description }}</p><div class="meta">{{ post.date | date: "%-d %B %Y" }}</div></div></a>
