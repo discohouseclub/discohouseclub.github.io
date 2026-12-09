@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: feature
 title: 'David Hopperman Brings pure Disco House Heat with "Dance Dance" on Black Jack Records'
 date: 2026-12-09 13:48:07 +0000
 section: "News"
