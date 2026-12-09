@@ -5,19 +5,30 @@ description: "This week's release from Disco House Club."
 ---
 <main class="wrap">
 <div class="phead"><div class="kicker">Release of the Week</div><h1>Release of the Week</h1><p>One release a week, picked by Disco House Club.</p></div>
+{% assign rels = site.releases | sort: "date" | reverse %}{% assign cur = rels | first %}
+{% if cur %}
 <div class="sotw-hero">
-  <div class="sleeve big" style="background-image:url(images/no-splicer-cover.webp);"></div>
+  <div class="sleeve big" style="background-image:url({{ cur.cover }});"></div>
   <div>
     <span class="tag">This week</span>
-    <h3>No Splicer</h3>
-    <p class="byline">4NEY &amp; SEXPAYS</p>
-    <div class="prose">
-      <div class="embed"><iframe src="https://www.youtube.com/embed/Dye15PM-iKE?si=JZPDjE5ENT6bwWTY" height="400" width="100%" frameborder="0" loading="lazy"
+    <h3>{{ cur.title }}</h3>
+    <p class="byline">{{ cur.artist }}</p>
+    {% if cur.youtube %}<div class="prose">
+      <div class="embed"><iframe src="https://www.youtube.com/embed/{{ cur.youtube }}" height="400" width="100%" frameborder="0" loading="lazy"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="No Splicer on YouTube"></iframe></div>
-    </div>
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="{{ cur.title }} on YouTube"></iframe></div>
+    </div>{% endif %}
   </div>
 </div>
+{% endif %}
 <h2>Previous picks</h2>
-<p class="empty">Previous picks will appear here once there are some.</p>
+<div class="grid g3">
+{% for r in rels offset:1 %}
+  <a class="sotwpanel" href="release-of-the-week.html">
+    <div class="sleeve" style="background-image:url({{ r.cover }});"></div>
+    <strong>{{ r.title }}</strong>
+    <em>{{ r.artist }}</em>
+  </a>
+{% endfor %}
+</div>
 </main>
