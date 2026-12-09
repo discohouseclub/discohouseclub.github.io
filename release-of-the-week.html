@@ -4,14 +4,13 @@ title: "Release of the Week"
 description: "This week's release from Disco House Club."
 ---
 <main class="wrap">
-<div class="phead"><div class="kicker">Release of the Week</div><h1>Release of the Week</h1><p>One release a week, picked by Disco House Club.</p></div>
+<div class="phead"><h1>Release of the Week</h1><p>One release a week, picked by Disco House Club.</p></div>
 {% assign rels = site.releases | sort: "date" | reverse %}{% assign cur = rels | first %}
 {% if cur %}
 <div class="sotw-hero">
   <div class="sleeve big" style="background-image:url({{ cur.cover }});"></div>
   <div>
-    <span class="tag">This week</span>
-    <h3>{{ cur.title }}</h3>
+        <h3>{{ cur.title }}</h3>
     <p class="byline">{{ cur.artist }}</p>
     {% if cur.youtube %}<div class="prose">
       <div class="embed"><iframe src="https://www.youtube.com/embed/{{ cur.youtube }}" height="400" width="100%" frameborder="0" loading="lazy"
