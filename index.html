@@ -20,11 +20,12 @@ description: "Disco House Club: music and stories for Disco House, Filter House,
   <section class="panel">
     <div class="panelhead"><h3>Release of the week</h3><a href="release-of-the-week.html">View all &rarr;</a></div>
     <div class="panelbody">
-      <a class="sotwpanel" href="release-of-the-week.html">
-        <div class="sleeve" style="background-image:url(images/no-splicer-cover.webp);"></div>
-        <strong>No Splicer</strong>
-        <em>4NEY &amp; SEXPAYS</em>
-      </a>
+      {% assign rels = site.releases | sort: "date" | reverse %}{% assign cur = rels | first %}
+      {% if cur %}<a class="sotwpanel" href="release-of-the-week.html">
+        <div class="sleeve" style="background-image:url({{ cur.cover }});"></div>
+        <strong>{{ cur.title }}</strong>
+        <em>{{ cur.artist }}</em>
+      </a>{% endif %}
     </div>
   </section>
   <section class="panel">
