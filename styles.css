@@ -1285,3 +1285,7 @@ nav#nav{justify-content:center;flex-wrap:wrap}
 
 /* release panel header: no "View all", title stays on one line */
 .relhead h3{white-space:nowrap;letter-spacing:.08em}
+
+/* typography: Syne for headlines, DM Sans for body and article text */
+h1,h2,h3,.slideinner h2,.tilebody h3{font-family:'Syne',system-ui,sans-serif}
+.prose,.prose p,.prose li,.prose blockquote{font-family:'DM Sans',system-ui,sans-serif}
