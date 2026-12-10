@@ -18,9 +18,23 @@
   var isMobile = window.matchMedia('(max-width:640px)').matches;
 
   function show(n) {
+    var prev = i;
     i = (n + slides.length) % slides.length;
+    if (prev === i) return;
     for (var k = 0; k < slides.length; k++) {
-      slides[k].classList.toggle('on', k === i);
+      var s = slides[k];
+      if (k === i) {
+        // come in from the right: clear any leftover 'out' first, then slide in
+        s.classList.remove('out');
+        void s.offsetWidth;
+        s.classList.add('on');
+      } else if (k === prev) {
+        // leave to the left
+        s.classList.remove('on');
+        s.classList.add('out');
+      } else {
+        s.classList.remove('on', 'out');
+      }
       if (dots[k]) dots[k].classList.toggle('on', k === i);
     }
   }
