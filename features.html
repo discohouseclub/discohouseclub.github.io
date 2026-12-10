@@ -7,7 +7,7 @@ description: "Longer pieces on the scene: where it came from and where it is goi
 <div class="phead"><h1>Features</h1></div>
 <div class="grid g3">
 {% for post in site.posts %}{% if post.section == "Features" %}
-<a class="card thumbcard" href="{{ post.url }}"><div class="thumb" style="{{ post.thumb_style }}"></div><div class="cardbody"><h3>{{ post.title }}</h3><p>{{ post.description }}</p><div class="meta">{{ post.date | date: "%-d %B %Y" }}</div></div></a>
+<a class="card thumbcard" href="{{ post.url }}"><div class="thumb" style="{{ post.thumb_style }}"></div><div class="cardbody"><h3>{{ post.title }}</h3><p>{{ post.description }}</p><div class="meta">{{ post.date | date: "%B %-d, %Y" }}</div></div></a>
 {% endif %}{% endfor %}
 </div>
 </main>
