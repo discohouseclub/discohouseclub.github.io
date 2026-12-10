@@ -1313,3 +1313,33 @@ h1,h2,h3,.slideinner h2,.tilebody h3{font-family:'Inter',system-ui,sans-serif}
 @keyframes bgfade{from{opacity:0}to{opacity:.7}}
 @keyframes bgdrift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-3%,2%,0) scale(1.06)}}
 @media (prefers-reduced-motion:reduce){.bg::before{animation:none;opacity:.7}}
+
+/* stronger motion: a clearer drift and a fade-up when the page loads */
+.bg::before{animation:bgfade 1.8s ease both,bgdrift 14s ease-in-out infinite alternate}
+@keyframes bgdrift{from{transform:translate3d(-4%,-2%,0) scale(1.02)}to{transform:translate3d(4%,3%,0) scale(1.14)}}
+@keyframes rise{from{opacity:0;transform:translate3d(0,14px,0)}to{opacity:1;transform:none}}
+header{animation:rise .7s ease both}
+.dash,.panels{animation:rise .9s .15s ease both}
+@media (prefers-reduced-motion:reduce){header,.dash,.panels{animation:none}}
+
+/* element animations: content rises in as it loads, cards lift on hover.
+   Plain CSS, so nothing stays hidden if scripts are off. */
+@keyframes rise{from{opacity:0;transform:translate3d(0,14px,0)}to{opacity:1;transform:none}}
+.phead,.hero,.tiles>*,.panels>.panel,.strip>.stripcol,.grid>.card,.grid>.thumbcard,.sotw-hero,.article>*{
+  animation:rise .7s cubic-bezier(.2,.7,.2,1) both;
+}
+.panels>.panel:nth-child(2){animation-delay:.1s}
+.panels>.panel:nth-child(3){animation-delay:.2s}
+.tiles>*:nth-child(1){animation-delay:.05s}.tiles>*:nth-child(2){animation-delay:.12s}
+.tiles>*:nth-child(3){animation-delay:.19s}.tiles>*:nth-child(4){animation-delay:.26s}
+.grid>*:nth-child(3n+2){animation-delay:.08s}.grid>*:nth-child(3n){animation-delay:.16s}
+.row{transition:background .2s,transform .2s}
+.row:hover{transform:translateX(3px)}
+.tile,.card,.thumbcard,.sotwpanel{transition:transform .25s ease,border-color .25s ease,background .25s ease}
+.tile:hover,.card:hover,.thumbcard:hover,.sotwpanel:hover{transform:translateY(-3px)}
+.herobtn{transition:background .25s,color .25s,transform .25s}
+.slide:hover .herobtn{transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){
+  .phead,.hero,.tiles>*,.panels>.panel,.strip>.stripcol,.grid>.card,.grid>.thumbcard,.sotw-hero,.article>*{animation:none}
+  .row:hover,.tile:hover,.card:hover,.thumbcard:hover,.sotwpanel:hover{transform:none}
+}
