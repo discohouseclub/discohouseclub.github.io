@@ -1,4 +1,4 @@
-/* Filter Club — shared styles */
+/* Disco House Club — shared styles */
 
 :root{
   --bg:#0b0c10;
@@ -1307,3 +1307,9 @@ h1,h2,h3,.slideinner h2,.tilebody h3{font-family:'Inter',system-ui,sans-serif}
   --dimmer:#8e929d;
   --line:rgba(255,255,255,.14);
 }
+
+/* background gradient: ~70% strength, fades in and drifts slowly */
+.bg::before{opacity:.7;animation:bgfade 1.8s ease both,bgdrift 26s ease-in-out infinite alternate}
+@keyframes bgfade{from{opacity:0}to{opacity:.7}}
+@keyframes bgdrift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-3%,2%,0) scale(1.06)}}
+@media (prefers-reduced-motion:reduce){.bg::before{animation:none;opacity:.7}}
