@@ -1370,13 +1370,8 @@ header{background:rgba(11,12,16,.45)}
 /* banner button: a pill in mixed case, not outlined capitals */
 .herobtn{border-radius:999px;background:#f5f5f5;color:#0b0c10;border-color:transparent;text-transform:none;letter-spacing:0;font-size:.95rem;font-weight:600;padding:.7rem 1.9rem}
 
-/* brand colours: near-black ground, hot pink accent (sampled from the brand background) */
+/* brand colours: near-black ground and pink glow; text and accents stay white */
 :root{
   --bg:#0b0708;
-  --accent:#e8197f;
-  --accent-soft:rgba(232,25,127,.16);
-  --pink:#e8197f;
-  --pink-soft:rgba(232,25,127,.15);
 }
 header{background:rgba(11,7,8,.5)}
-.dots .dot.on{background:var(--accent);border-color:var(--accent)}
