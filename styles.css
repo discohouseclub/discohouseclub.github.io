@@ -38,10 +38,10 @@ body{
 .bg::before{
   content:"";position:absolute;inset:-30%;
   background:
-    radial-gradient(60vw 60vw at 0% 0%,     rgba(109,75,255,.95), transparent 68%),
-    radial-gradient(44vw 44vw at 100% 0%,   rgba(38,190,170,.55), transparent 68%),
-    radial-gradient(56vw 56vw at 100% 100%, rgba(255,61,120,.70), transparent 68%),
-    radial-gradient(70vw 40vw at 45% 115%,  rgba(255,176,32,.28), transparent 70%);
+    radial-gradient(60vw 60vw at 100% 40%,  rgba(232,25,127,.85), transparent 68%),
+    radial-gradient(48vw 48vw at 100% 100%, rgba(225,21,122,.75), transparent 68%),
+    radial-gradient(44vw 44vw at 62% 0%,    rgba(122,26,52,.55), transparent 68%),
+    radial-gradient(70vw 40vw at 30% 115%,  rgba(90,18,60,.45), transparent 70%);
   filter:blur(12px);
 }
 .grain{
@@ -1369,3 +1369,14 @@ header{background:rgba(11,12,16,.45)}
 @media (prefers-reduced-motion:reduce){.about-body>p{animation:none}}
 /* banner button: a pill in mixed case, not outlined capitals */
 .herobtn{border-radius:999px;background:#f5f5f5;color:#0b0c10;border-color:transparent;text-transform:none;letter-spacing:0;font-size:.95rem;font-weight:600;padding:.7rem 1.9rem}
+
+/* brand colours: near-black ground, hot pink accent (sampled from the brand background) */
+:root{
+  --bg:#0b0708;
+  --accent:#e8197f;
+  --accent-soft:rgba(232,25,127,.16);
+  --pink:#e8197f;
+  --pink-soft:rgba(232,25,127,.15);
+}
+header{background:rgba(11,7,8,.5)}
+.dots .dot.on{background:var(--accent);border-color:var(--accent)}
