@@ -38,9 +38,9 @@ body{
 .bg::before{
   content:"";position:absolute;inset:-30%;
   background:
-    radial-gradient(50vw 50vw at 10% 0%,   rgba(109,75,255,.30), transparent 62%),
-    radial-gradient(46vw 46vw at 96% 18%,  rgba(255,255,255,.18), transparent 62%),
-    radial-gradient(64vw 44vw at 46% 108%, rgba(255,157,77,.14), transparent 66%);
+    radial-gradient(56vw 56vw at 8% 2%,    rgba(109,75,255,.55), transparent 64%),
+    radial-gradient(48vw 48vw at 96% 16%,  rgba(255,61,154,.42), transparent 62%),
+    radial-gradient(66vw 46vw at 48% 110%, rgba(255,176,32,.38), transparent 66%);
   filter:blur(12px);
 }
 .grain{
