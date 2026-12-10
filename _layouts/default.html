@@ -7,6 +7,14 @@
 <meta name="description" content="{{ page.description | default: site.description }}">
 <meta property="og:site_name" content="Disco House Club">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://discohouseclub.github.io{{ page.url }}">
+<meta property="og:image" content="https://discohouseclub.github.io/images/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{% if page.url == "/" %}Disco House Club{% else %}{{ page.title }} | Disco House Club{% endif %}">
+<meta name="twitter:description" content="{{ page.description | default: site.description }}">
+<meta name="twitter:image" content="https://discohouseclub.github.io/images/social-preview.png">
 <meta property="og:title" content="{% if page.title %}{{ page.title }} | {% endif %}Disco House Club">
 <meta property="og:description" content="{{ page.description | default: site.description }}">
 <meta name="theme-color" content="#0b0c10">
