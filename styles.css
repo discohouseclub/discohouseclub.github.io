@@ -1359,3 +1359,13 @@ header{background:rgba(11,12,16,.45)}
   .slide,.slide.on,.slide.out{transition:none}
   .slide.on .slideinner{animation:none}
 }
+
+/* About page: the paragraphs rise in one after another */
+.about-body>p{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.about-body>p:nth-child(1){animation-delay:.1s}
+.about-body>p:nth-child(2){animation-delay:.2s}
+.about-body>p:nth-child(3){animation-delay:.3s}
+.about-body>p:nth-child(4){animation-delay:.4s}
+@media (prefers-reduced-motion:reduce){.about-body>p{animation:none}}
+/* banner button: a pill in mixed case, not outlined capitals */
+.herobtn{border-radius:999px;background:#f5f5f5;color:#0b0c10;border-color:transparent;text-transform:none;letter-spacing:0;font-size:.95rem;font-weight:600;padding:.7rem 1.9rem}
