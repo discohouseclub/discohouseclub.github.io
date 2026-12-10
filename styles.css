@@ -1277,7 +1277,7 @@ nav#nav{justify-content:center;flex-wrap:wrap}
 
 /* banner pager: short thick bars instead of dots */
 .dots{gap:8px}
-.dots .dot{width:26px;height:4px;border-radius:2px;border:0;background:rgba(255,255,255,.35)}
+.dots .dot{width:44px;height:4px;border-radius:2px;border:0;background:rgba(255,255,255,.35)}
 .dots .dot.on{background:#fff;border:0}
 /* release of the week: a narrower column on the homepage, cover fills it */
 .panels{grid-template-columns:260px 1fr 1fr}
