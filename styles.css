@@ -38,9 +38,10 @@ body{
 .bg::before{
   content:"";position:absolute;inset:-30%;
   background:
-    radial-gradient(56vw 56vw at 8% 2%,    rgba(109,75,255,.55), transparent 64%),
-    radial-gradient(48vw 48vw at 96% 16%,  rgba(255,61,154,.42), transparent 62%),
-    radial-gradient(66vw 46vw at 48% 110%, rgba(255,176,32,.38), transparent 66%);
+    radial-gradient(60vw 60vw at 0% 0%,     rgba(109,75,255,.95), transparent 68%),
+    radial-gradient(44vw 44vw at 100% 0%,   rgba(38,190,170,.55), transparent 68%),
+    radial-gradient(56vw 56vw at 100% 100%, rgba(255,61,120,.70), transparent 68%),
+    radial-gradient(70vw 40vw at 45% 115%,  rgba(255,176,32,.28), transparent 70%);
   filter:blur(12px);
 }
 .grain{
@@ -1343,3 +1344,7 @@ header{animation:rise .7s ease both}
   .phead,.hero,.tiles>*,.panels>.panel,.strip>.stripcol,.grid>.card,.grid>.thumbcard,.sotw-hero,.article>*{animation:none}
   .row:hover,.tile:hover,.card:hover,.thumbcard:hover,.sotwpanel:hover{transform:none}
 }
+
+/* let the gradient show through the top bar and deepen the ground behind it */
+header{background:rgba(11,12,16,.45)}
+:root{--bg:#0d0e13}
