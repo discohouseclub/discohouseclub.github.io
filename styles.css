@@ -1348,3 +1348,14 @@ header{animation:rise .7s ease both}
 /* let the gradient show through the top bar and deepen the ground behind it */
 header{background:rgba(11,12,16,.45)}
 :root{--bg:#0d0e13}
+
+/* banner: slides glide sideways, and the text rises as its slide arrives */
+.slide{opacity:1;visibility:visible;transform:translateX(100%);transition:none}
+.slide.on{transform:none;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.slide.out{transform:translateX(-100%);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+@keyframes textup{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.slide.on .slideinner{animation:textup .7s .2s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){
+  .slide,.slide.on,.slide.out{transition:none}
+  .slide.on .slideinner{animation:none}
+}
