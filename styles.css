@@ -1297,3 +1297,13 @@ h1,h2,h3,.slideinner h2,.tilebody h3{font-family:'Inter',system-ui,sans-serif}
 .sotw-hero .byline{border-bottom:0;padding-bottom:0;margin-top:0;margin-bottom:.2rem}
 /* banner photo: stronger blur, dimmer photo layer */
 .slidebg{inset:-30px;filter:brightness(.58) contrast(1.08) blur(10px);opacity:.6}
+
+/* brighter palette: lighter ground, panels and secondary text */
+:root{
+  --bg:#16171d;
+  --panel:rgba(255,255,255,.06);
+  --panel-hi:rgba(255,255,255,.1);
+  --dim:#b8bcc6;
+  --dimmer:#8e929d;
+  --line:rgba(255,255,255,.14);
+}
