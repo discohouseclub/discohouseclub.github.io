@@ -1375,3 +1375,9 @@ header{background:rgba(11,12,16,.45)}
   --bg:#0b0708;
 }
 header{background:rgba(11,7,8,.5)}
+
+/* article cover: a 16:9 frame that shows the whole image, not a crop */
+.articlehero{height:auto;aspect-ratio:16/9;background-size:contain;background-color:#0b0708}
+
+/* more room between the cover and the article text */
+.articlehero{margin-bottom:2.6rem}
