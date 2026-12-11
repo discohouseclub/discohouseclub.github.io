@@ -9,5 +9,8 @@ thumb_style: "background-image:url(images/your-cover.jpg);"
 hero_style: "background-image:url(images/your-cover.jpg);"
 # Optional: embed a YouTube video instead of the hero image. Use only the video ID.
 # youtube: "dQw4w9WgXcQ"
+# Optional: a button at the bottom of the post. Both lines are optional.
+# button_text: "View release"
+# button_url: "https://example.com"
 ---
 Write the post here.
