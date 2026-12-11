@@ -6,5 +6,8 @@ section: "News"
 standfirst: "One sentence that appears under the title."
 description: "Short summary for the News or Features list."
 thumb_style: "background-image:url(images/your-cover.jpg);"
+hero_style: "background-image:url(images/your-cover.jpg);"
+# Optional: embed a YouTube video instead of the hero image. Use only the video ID.
+# youtube: "dQw4w9WgXcQ"
 ---
 Write the post here.
