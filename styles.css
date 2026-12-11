@@ -1391,3 +1391,8 @@ header{background:rgba(11,7,8,.5)}
 /* optional button at the bottom of a post (set `button_url:` and optionally `button_text:` in front matter) */
 .postbtn{margin:2.6rem 0 0}
 .postbtn .herobtn{margin-top:0}
+
+
+/* posts use more of the screen width, so they don't sit in a narrow centre column */
+.article{max-width:1080px}
+.article .prose{max-width:76ch}
