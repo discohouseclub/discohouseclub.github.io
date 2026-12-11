@@ -1,7 +1,9 @@
 ---
 layout: default
 ---
+{% assign related = site.posts | where: "section", page.section | where_exp: "p", "p.url != page.url" | limit: 5 %}
 <main class="wrap">
+<div class="postlayout{% if related.size == 0 %} solo{% endif %}">
 <article class="article">
 <a class="back" href="{% if page.section == 'Features' %}features.html{% else %}news.html{% endif %}">&larr; Go back</a>
 <h1>{{ page.title }}</h1>
@@ -15,4 +17,19 @@ layout: default
 {% if page.button_url %}<p class="postbtn"><a class="herobtn" href="{{ page.button_url }}" target="_blank" rel="noopener">{{ page.button_text | default: "View release" }}</a></p>
 {% endif %}
 </article>
+{% if related.size > 0 %}
+<aside class="related" aria-label="{% if page.section == 'Features' %}More features{% else %}More news{% endif %}">
+<h2>{% if page.section == 'Features' %}More features{% else %}More news{% endif %}</h2>
+{% for p in related %}
+<a class="rel-item" href="{{ p.url }}">
+<span class="rel-thumb" style="{{ p.thumb_style }}"></span>
+<span class="rel-text">
+<span class="rel-title">{{ p.title }}</span>
+<span class="rel-date">{{ p.date | date: "%B %-d, %Y" }}</span>
+</span>
+</a>
+{% endfor %}
+</aside>
+{% endif %}
+</div>
 </main>
