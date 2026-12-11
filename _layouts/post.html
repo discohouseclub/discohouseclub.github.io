@@ -12,5 +12,7 @@ layout: default
 <div class="prose">
 {{ content }}
 </div>
+{% if page.button_url %}<p class="postbtn"><a class="herobtn" href="{{ page.button_url }}" target="_blank" rel="noopener">{{ page.button_text | default: "View release" }}</a></p>
+{% endif %}
 </article>
 </main>
