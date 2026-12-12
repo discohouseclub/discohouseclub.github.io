@@ -12,10 +12,19 @@ defaults:
     values:
       layout: "post"
       permalink: "/:title.html"
+  - scope:
+      path: ""
+      type: "artists"
+    values:
+      layout: "artist"
+      permalink: "/artists/:name.html"
 
 collections:
   releases:
     output: false
+  artists:
+    output: true
+
 
 # name shown in the byline of every post
 author: "Disco House Club"
