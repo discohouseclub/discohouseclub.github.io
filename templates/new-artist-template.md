@@ -1,6 +1,6 @@
 ---
 title: "Artist name"
-image: "images/your-artist-photo.jpg"
+image: "images/your-artist-photo.jpg"   # square photo, for example 1000x1000
 # Social links: add only the ones you want, with the full web address.
 # website: "https://example.com"
 # instagram: "https://instagram.com/username"
