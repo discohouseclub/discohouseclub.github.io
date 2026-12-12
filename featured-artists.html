@@ -5,14 +5,13 @@ description: "Artists featured by Disco House Club."
 ---
 <main class="wrap">
 <div class="phead"><h1>Featured Artists</h1></div>
-{% assign artists = site.artists | sort: "date" | reverse %}
+{% assign artists = site.artists | sort: "title" %}
 {% if artists.size > 0 %}
 <div class="grid g3">
 {% for a in artists %}
   <a class="sotwpanel" href="{{ a.url }}">
     <div class="sleeve" style="background-image:url({{ a.image }});"></div>
     <strong>{{ a.title }}</strong>
-    <em>{{ a.tagline }}</em>
   </a>
 {% endfor %}
 </div>
