@@ -1,10 +1,10 @@
 ---
 layout: "default"
-title: "Featured Artists"
-description: "Artists featured by Disco House Club."
+title: "Artists"
+description: "Artists covered by Disco House Club."
 ---
 <main class="wrap">
-<div class="phead"><h1>Featured Artists</h1></div>
+<div class="phead"><h1>Artists</h1></div>
 {% assign artists = site.artists | sort: "title" %}
 {% if artists.size > 0 %}
 <div class="grid g3">
@@ -16,6 +16,6 @@ description: "Artists featured by Disco House Club."
 {% endfor %}
 </div>
 {% else %}
-<p class="standfirst">Featured artists are coming soon.</p>
+<p class="standfirst">Artists are coming soon.</p>
 {% endif %}
 </main>
