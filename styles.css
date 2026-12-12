@@ -1430,9 +1430,9 @@ header{background:rgba(11,7,8,.5)}
 .artistcard h3{margin:0}
 
 /* artist profile: text beside a square photo, the whole block centred on the page; stacks on small screens */
-.artistwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:64px;align-items:center;max-width:960px;margin:0 auto;padding-bottom:20px}
+.artistwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:64px;align-items:start;max-width:960px;margin:0 auto;padding-bottom:20px}
 .artisttext{min-width:0}
-.artisttext h1{margin:0 0 .9rem}
+.artisttext h1{margin:0 0 1.2rem}
 .artisttext .prose{max-width:60ch}
 .artistpic{display:flex;justify-content:center}
 .artistimg{width:100%;aspect-ratio:1/1;border-radius:12px;background-color:#1a1416;background-size:cover;background-position:center}
