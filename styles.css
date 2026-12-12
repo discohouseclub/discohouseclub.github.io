@@ -1424,12 +1424,10 @@ header{background:rgba(11,7,8,.5)}
 .socials a{font-size:.8rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid rgba(255,255,255,.4);padding-bottom:3px;transition:border-color .2s}
 .socials a:hover{border-color:var(--ink)}
 
-/* artist cards on the Artists page rise in one after another, like the other card grids.
-   "backwards" fill, not "both", so the card keeps its hover lift once the animation has finished */
-.grid>.sotwpanel{animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards}
-.grid>.sotwpanel:nth-child(3n+2){animation-delay:.08s}
-.grid>.sotwpanel:nth-child(3n){animation-delay:.16s}
-@media (prefers-reduced-motion:reduce){.grid>.sotwpanel{animation:none}}
+/* artist cards use the same card as the features list, with a square photo instead of a wide one */
+.artistcard .thumb{aspect-ratio:1/1;max-height:none;background-color:#1a1416}
+.artistcard .cardbody{padding:14px 18px 18px}
+.artistcard h3{margin:0}
 
 /* artist profile: text beside a square photo, the whole block centred on the page; stacks on small screens */
 .artistwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:64px;align-items:center;max-width:960px;margin:0 auto;padding-bottom:20px}
