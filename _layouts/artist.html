@@ -2,23 +2,29 @@
 layout: default
 ---
 <main class="wrap">
-<article class="article">
-<a class="back" href="featured-artists.html">&larr; Go back</a>
-<h1>{{ page.title }}</h1>
-{% if page.instagram or page.x or page.spotify or page.soundcloud or page.website %}
-<p class="socials">
-{% if page.website %}<a href="{{ page.website }}" target="_blank" rel="noopener">Website</a>{% endif %}
-{% if page.instagram %}<a href="{{ page.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}
-{% if page.x %}<a href="{{ page.x }}" target="_blank" rel="noopener">X</a>{% endif %}
-{% if page.spotify %}<a href="{{ page.spotify }}" target="_blank" rel="noopener">Spotify</a>{% endif %}
-{% if page.soundcloud %}<a href="{{ page.soundcloud }}" target="_blank" rel="noopener">SoundCloud</a>{% endif %}
-</p>
-{% endif %}
-{% if page.image %}<div class="articlehero" style="background-image:url({{ page.image }});background-size:cover;background-position:center;"></div>{% endif %}
-<div class="prose">
-{{ content }}
+<a class="back" href="artists.html">&larr; Go back</a>
+<div class="artistwrap">
+  <div class="artisttext">
+    <h1>{{ page.title }}</h1>
+    {% if page.instagram or page.x or page.spotify or page.soundcloud or page.website %}
+    <p class="socials">
+    {% if page.website %}<a href="{{ page.website }}" target="_blank" rel="noopener">Website</a>{% endif %}
+    {% if page.instagram %}<a href="{{ page.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}
+    {% if page.x %}<a href="{{ page.x }}" target="_blank" rel="noopener">X</a>{% endif %}
+    {% if page.spotify %}<a href="{{ page.spotify }}" target="_blank" rel="noopener">Spotify</a>{% endif %}
+    {% if page.soundcloud %}<a href="{{ page.soundcloud }}" target="_blank" rel="noopener">SoundCloud</a>{% endif %}
+    </p>
+    {% endif %}
+    <div class="prose">
+    {{ content }}
+    </div>
+    {% if page.button_url %}<p class="postbtn"><a class="herobtn" href="{{ page.button_url }}" target="_blank" rel="noopener">{{ page.button_text | default: "Listen" }}</a></p>
+    {% endif %}
+  </div>
+  {% if page.image %}
+  <div class="artistpic">
+    <div class="artistimg" style="background-image:url({{ page.image }});"></div>
+  </div>
+  {% endif %}
 </div>
-{% if page.button_url %}<p class="postbtn"><a class="herobtn" href="{{ page.button_url }}" target="_blank" rel="noopener">{{ page.button_text | default: "Listen" }}</a></p>
-{% endif %}
-</article>
 </main>
