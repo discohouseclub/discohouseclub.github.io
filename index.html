@@ -21,7 +21,7 @@ description: "Disco House Club: music and stories for Disco House, Filter House,
     <div class="panelhead relhead"><h3>Release of the week</h3></div>
     <div class="panelbody">
       {% assign rels = site.releases | sort: "date" | reverse %}{% assign cur = rels | first %}
-      {% if cur %}<a class="sotwpanel" href="release-of-the-week.html">
+      {% if cur %}<a class="sotwpanel" href="{% if cur.youtube %}https://www.youtube.com/watch?v={{ cur.youtube }}{% else %}index.html{% endif %}" target="_blank" rel="noopener">
         <div class="sleeve" style="background-image:url({{ cur.cover }});"></div>
         <strong>{{ cur.title }}</strong>
         <em>{{ cur.artist }}</em>
