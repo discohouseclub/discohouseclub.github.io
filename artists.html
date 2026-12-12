@@ -7,7 +7,7 @@ description: "Artists covered by Disco House Club."
 <div class="phead"><h1>Artists</h1></div>
 {% assign artists = site.artists | sort: "title" %}
 {% if artists.size > 0 %}
-<div class="grid g3">
+<div class="grid g4">
 {% for a in artists %}
   <a class="card thumbcard artistcard" href="{{ a.url }}"><div class="thumb" style="background-image:url({{ a.image }});"></div><div class="cardbody"><h3>{{ a.title }}</h3></div></a>
 {% endfor %}
