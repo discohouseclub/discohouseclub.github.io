@@ -5,10 +5,16 @@ layout: default
 <article class="article">
 <a class="back" href="featured-artists.html">&larr; Go back</a>
 <h1>{{ page.title }}</h1>
-<p class="standfirst">{{ page.tagline }}</p>
-{% if page.youtube %}<div class="articlehero video"><iframe src="https://www.youtube-nocookie.com/embed/{{ page.youtube }}" title="{{ page.title | escape }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-{% elsif page.image %}<div class="articlehero" style="background-image:url({{ page.image }});background-size:cover;background-position:center;"></div>
+{% if page.instagram or page.x or page.spotify or page.soundcloud or page.website %}
+<p class="socials">
+{% if page.website %}<a href="{{ page.website }}" target="_blank" rel="noopener">Website</a>{% endif %}
+{% if page.instagram %}<a href="{{ page.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}
+{% if page.x %}<a href="{{ page.x }}" target="_blank" rel="noopener">X</a>{% endif %}
+{% if page.spotify %}<a href="{{ page.spotify }}" target="_blank" rel="noopener">Spotify</a>{% endif %}
+{% if page.soundcloud %}<a href="{{ page.soundcloud }}" target="_blank" rel="noopener">SoundCloud</a>{% endif %}
+</p>
 {% endif %}
+{% if page.image %}<div class="articlehero" style="background-image:url({{ page.image }});background-size:cover;background-position:center;"></div>{% endif %}
 <div class="prose">
 {{ content }}
 </div>
