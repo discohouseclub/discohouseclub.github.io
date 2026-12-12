@@ -1418,3 +1418,8 @@ header{background:rgba(11,7,8,.5)}
   .postlayout{grid-template-columns:1fr;gap:0}
   .related{position:static;margin-top:52px}
 }
+
+/* artist social links, shown under the artist's name */
+.socials{display:flex;flex-wrap:wrap;gap:10px 24px;margin:0 0 2rem}
+.socials a{font-size:.8rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid rgba(255,255,255,.4);padding-bottom:3px;transition:border-color .2s}
+.socials a:hover{border-color:var(--ink)}
