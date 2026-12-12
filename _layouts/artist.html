@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<main class="wrap">
+<article class="article">
+<a class="back" href="featured-artists.html">&larr; Go back</a>
+<h1>{{ page.title }}</h1>
+<p class="standfirst">{{ page.tagline }}</p>
+{% if page.youtube %}<div class="articlehero video"><iframe src="https://www.youtube-nocookie.com/embed/{{ page.youtube }}" title="{{ page.title | escape }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+{% elsif page.image %}<div class="articlehero" style="background-image:url({{ page.image }});background-size:cover;background-position:center;"></div>
+{% endif %}
+<div class="prose">
+{{ content }}
+</div>
+{% if page.button_url %}<p class="postbtn"><a class="herobtn" href="{{ page.button_url }}" target="_blank" rel="noopener">{{ page.button_text | default: "Listen" }}</a></p>
+{% endif %}
+</article>
+</main>
