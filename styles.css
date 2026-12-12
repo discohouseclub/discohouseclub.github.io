@@ -1430,3 +1430,19 @@ header{background:rgba(11,7,8,.5)}
 .grid>.sotwpanel:nth-child(3n+2){animation-delay:.08s}
 .grid>.sotwpanel:nth-child(3n){animation-delay:.16s}
 @media (prefers-reduced-motion:reduce){.grid>.sotwpanel{animation:none}}
+
+/* artist profile: text beside a square photo, the whole block centred on the page; stacks on small screens */
+.artistwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:64px;align-items:center;max-width:960px;margin:0 auto;padding-bottom:20px}
+.artisttext{min-width:0}
+.artisttext h1{margin:0 0 .9rem}
+.artisttext .prose{max-width:60ch}
+.artistpic{display:flex;justify-content:center}
+.artistimg{width:100%;aspect-ratio:1/1;border-radius:12px;background-color:#1a1416;background-size:cover;background-position:center}
+.artistwrap>*{animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards}
+.artistwrap>.artistpic{animation-delay:.12s}
+@media (prefers-reduced-motion:reduce){.artistwrap>*{animation:none}}
+@media (max-width:760px){
+  .artistwrap{grid-template-columns:1fr;gap:34px}
+  .artistpic{order:-1}
+  .artistimg{max-width:300px}
+}
