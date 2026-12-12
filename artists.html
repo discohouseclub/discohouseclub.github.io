@@ -9,10 +9,7 @@ description: "Artists covered by Disco House Club."
 {% if artists.size > 0 %}
 <div class="grid g3">
 {% for a in artists %}
-  <a class="sotwpanel" href="{{ a.url }}">
-    <div class="sleeve" style="background-image:url({{ a.image }});"></div>
-    <strong>{{ a.title }}</strong>
-  </a>
+  <a class="card thumbcard artistcard" href="{{ a.url }}"><div class="thumb" style="background-image:url({{ a.image }});"></div><div class="cardbody"><h3>{{ a.title }}</h3></div></a>
 {% endfor %}
 </div>
 {% else %}
