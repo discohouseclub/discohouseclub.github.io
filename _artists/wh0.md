@@ -2,10 +2,10 @@
 title: "Wh0"
 image: "images/Artists/wh0.png"
 # Social links: add only the ones you want, with the full web address.
-# website: "https://thisiswh0.com"
-# instagram: "https://instagram.com/thisiswh0"
-# spotify: "https://open.spotify.com/artist/132Hhe61bhvXtkygENHZHA"
-# soundcloud: "https://soundcloud.com/thisiswh0"
+website: "https://thisiswh0.com"
+instagram: "https://instagram.com/thisiswh0"
+spotify: "https://open.spotify.com/artist/132Hhe61bhvXtkygENHZHA"
+soundcloud: "https://soundcloud.com/thisiswh0"
 # Optional: a button at the bottom of the page.
 # button_text: "Listen"
 # button_url: "https://example.com"
