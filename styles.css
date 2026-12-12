@@ -1448,10 +1448,12 @@ header{background:rgba(11,7,8,.5)}
 @media (max-width:1000px){.artistgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:560px){.artistgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-/* buttons (Read, View release, Listen): outlined, squared corners, capitals with an arrow.
-   On hover they take a light brand-pink tint and the arrow slides along */
-.herobtn{display:inline-flex;align-items:center;gap:.7rem;margin-top:1.5rem;padding:.85rem 1.6rem;border-radius:4px;border:1px solid rgba(255,255,255,.6);background:transparent;color:var(--ink);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:background .25s,border-color .25s,color .25s}
-.herobtn::after{content:"\2192";font-size:1rem;letter-spacing:0;line-height:1;transition:transform .25s ease}
+/* buttons (Read, View release, Listen): outlined, slightly rounded, capitals.
+   On hover they take a light brand-pink tint and a pink border */
+.herobtn{display:inline-flex;align-items:center;margin-top:1.5rem;padding:.85rem 1.6rem;border-radius:8px;border:1px solid rgba(255,255,255,.6);background:transparent;color:var(--ink);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;transition:background .25s,border-color .25s,color .25s}
 .herobtn:hover,.slide:hover .herobtn:hover{background:rgba(232,25,127,.18);border-color:#e8197f;color:var(--ink)}
-.herobtn:hover::after{transform:translateX(4px)}
 .slide:hover .herobtn{background:transparent;color:var(--ink)}
+
+/* header links in capitals */
+.navitem>a{text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;font-weight:700}
+@media (max-width:900px){.navitem>a{font-size:.85rem}}
