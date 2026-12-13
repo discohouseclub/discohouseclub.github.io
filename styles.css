@@ -1476,3 +1476,17 @@ header{background:rgba(11,7,8,.5)}
 /* About page text centred */
 .about-body{text-align:center}
 .about-body p{margin-left:auto;margin-right:auto}
+
+
+/* animations: the banner keeps its motion (the slide and the text rising in). Everything else stays still.
+   Hover and press effects are unchanged. */
+.bg::before,
+.dash,.panels,.panels>.panel,
+.phead,.hero,.tiles>*,.strip>.stripcol,.grid>*,.sotw-hero,.article>*,
+.about-body>p,.artistwrap>*,
+.live .dot,.listen .dot,.striplisten .disc::after
+{animation:none !important}
+
+/* fewer animations: only the banner (its slide and text) and the background keep moving.
+   Headings, cards, article text, About paragraphs, artist profiles and the pulsing dots are now still */
+.phead,.dash,.panels,.tiles>*,.panels>.panel,.strip>.stripcol,.grid>.card,.grid>.thumbcard,.sotw-hero,.article>*,.about-body>p,.artistwrap>*,.live .dot,.listen .dot,.striplisten .dot,.striplisten .disc::after{animation:none !important}
