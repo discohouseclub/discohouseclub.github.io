@@ -1457,3 +1457,22 @@ header{background:rgba(11,7,8,.5)}
 /* header links in capitals */
 .navitem>a{text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;font-weight:700}
 @media (max-width:900px){.navitem>a{font-size:.85rem}}
+
+/* News and Features: four cards across, smaller, and centred however many there are */
+.postgrid{display:flex;flex-wrap:wrap;justify-content:center;gap:28px 24px}
+.postgrid>.card{flex:0 0 calc((100% - 72px) / 4);max-width:calc((100% - 72px) / 4);display:flex;flex-direction:column}
+.postgrid>.card .cardbody h3{font-size:.98rem}
+.postgrid>.card .cardbody p{font-size:.86rem}
+@media (max-width:1000px){
+  .postgrid>.card{flex-basis:calc((100% - 48px) / 3);max-width:calc((100% - 48px) / 3)}
+}
+@media (max-width:720px){
+  .postgrid>.card{flex-basis:calc((100% - 24px) / 2);max-width:calc((100% - 24px) / 2)}
+}
+@media (max-width:460px){
+  .postgrid>.card{flex-basis:100%;max-width:100%}
+}
+
+/* About page text centred */
+.about-body{text-align:center}
+.about-body p{margin-left:auto;margin-right:auto}
