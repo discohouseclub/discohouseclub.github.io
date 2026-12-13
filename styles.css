@@ -1490,3 +1490,9 @@ header{background:rgba(11,7,8,.5)}
 /* fewer animations: only the banner (its slide and text) and the background keep moving.
    Headings, cards, article text, About paragraphs, artist profiles and the pulsing dots are now still */
 .phead,.dash,.panels,.tiles>*,.panels>.panel,.strip>.stripcol,.grid>.card,.grid>.thumbcard,.sotw-hero,.article>*,.about-body>p,.artistwrap>*,.live .dot,.listen .dot,.striplisten .dot,.striplisten .disc::after{animation:none !important}
+
+/* footer: one centred line, no empty space above it */
+.foot{padding:24px 24px 26px}
+.footbar{border-top:0;padding-top:0;justify-content:center;align-items:center;gap:.4rem .9rem;font-size:.8rem;letter-spacing:.04em;margin:0}
+.footbar .sep{color:var(--dimmer)}
+.footbar .ilink{font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;color:var(--ink);border-bottom-color:rgba(255,255,255,.4)}
