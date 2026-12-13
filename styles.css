@@ -1496,3 +1496,6 @@ header{background:rgba(11,7,8,.5)}
 .footbar{border-top:0;padding-top:0;justify-content:center;align-items:center;gap:.4rem .9rem;font-size:.8rem;letter-spacing:.04em;margin:0}
 .footbar .sep{color:var(--dimmer)}
 .footbar .ilink{font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;color:var(--ink);border-bottom-color:rgba(255,255,255,.4)}
+
+/* banner titles in normal case, not capitals */
+.slideinner h2{text-transform:none;letter-spacing:-.01em}
