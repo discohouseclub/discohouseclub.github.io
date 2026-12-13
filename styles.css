@@ -1354,7 +1354,7 @@ header{background:rgba(11,12,16,.45)}
 .slide.on{transform:none;transition:transform .9s cubic-bezier(.25,.7,.25,1)}
 .slide.out{transform:translateX(-100%);transition:transform .9s cubic-bezier(.25,.7,.25,1)}
 @keyframes textup{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-.slide.on .slideinner{animation:textup 1s .3s cubic-bezier(.25,.7,.25,1) both}
+.slide.on .slideinner{animation:none}
 @media (prefers-reduced-motion:reduce){
   .slide,.slide.on,.slide.out{transition:none}
   .slide.on .slideinner{animation:none}
