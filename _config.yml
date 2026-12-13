@@ -23,7 +23,7 @@ collections:
   releases:
     output: false
   artists:
-    output: true
+    output: false
 
 
 # name shown in the byline of every post
