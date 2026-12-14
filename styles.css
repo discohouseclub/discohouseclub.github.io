@@ -1,4 +1,4 @@
-/* Disco House Club — styles */
+/* Disco House Club — shared styles */
 
 :root{
   --bg:#0b0c10;
@@ -1498,4 +1498,4 @@ header{background:rgba(11,7,8,.5)}
 .footbar .ilink{font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;color:var(--ink);border-bottom-color:rgba(255,255,255,.4)}
 
 /* banner titles in normal case, not capitals */
-.slideinner h2{text-transform:none;letter-spacing:-.01em}
+.slideinner h2{text-transform:none;letter-spacing:-.06em;line-height:.98;font-weight:800}
