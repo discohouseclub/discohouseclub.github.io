@@ -1501,7 +1501,8 @@ header{background:rgba(11,7,8,.5)}
 /* banner titles in normal case, not capitals */
 .slideinner h2{text-transform:none;letter-spacing:-.04em;line-height:.98;font-weight:800}
 
-/* homepage: follow-us card in the left column, same height as its row, image centred */
-.panels > .followpanel{align-self:stretch;display:flex;flex-direction:column;overflow:hidden}
-.followcard{flex:1;display:flex;align-items:center;justify-content:center;padding:0;min-height:0}
-.followcard img{display:block;width:100%;height:auto;max-height:100%;object-fit:contain}
+/* homepage: follow-us card in the left column. The row height comes from the
+   news panel; the image is contained and centred inside it. */
+.panels > .followpanel{align-self:stretch;position:relative;overflow:hidden;min-height:100%}
+.followcard{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.followcard img{display:block;width:100%;height:100%;object-fit:contain}
