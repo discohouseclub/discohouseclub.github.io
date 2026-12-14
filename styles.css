@@ -1501,9 +1501,25 @@ header{background:rgba(11,7,8,.5)}
 /* banner titles in normal case, not capitals */
 .slideinner h2{text-transform:none;letter-spacing:-.04em;line-height:.98;font-weight:800}
 
-/* homepage: follow-us card in the left column. Sized to the height the old
-   Release of the Week panel had: its square cover plus header and text lines,
-   about 1.39 x the column width. The image fills the card and is cropped to fit. */
+/* homepage: follow-us card in the left column, built in CSS so it can animate.
+   Sized to the old Release of the Week panel height (about 1.39 x column width). */
 .panels > .followpanel{align-self:start;overflow:hidden;padding:0}
-.followcard{display:block;position:relative;width:100%;aspect-ratio:1 / 1.39}
-.followcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.followcard{
+  display:block;position:relative;width:100%;aspect-ratio:1 / 1.39;container-type:inline-size;
+  background:linear-gradient(170deg,#17090f 0%,#1d0c15 45%,#5b1630 100%);
+  color:#fff;text-decoration:none;overflow:hidden;
+}
+.fu-inner{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4.2cqw;padding:0 6cqw;text-align:center}
+.fu-inner p{margin:0;white-space:nowrap;opacity:0;will-change:transform,filter,opacity;animation:fu-loop 7s cubic-bezier(.2,.7,.2,1) infinite}
+.fu-logo{font-size:10.6cqw;line-height:1;letter-spacing:-.03em;font-weight:400;animation-delay:0s}
+.fu-logo b{font-weight:800;letter-spacing:-.045em}
+.fu-follow{font-size:6.2cqw;line-height:1;font-weight:400;letter-spacing:.62em;padding-left:.62em;animation-delay:.18s}
+.fu-handle{font-size:4.6cqw;line-height:1;font-weight:600;letter-spacing:-.005em;animation-delay:.34s}
+@keyframes fu-loop{
+  0%   {opacity:0;transform:translateX(38cqw);filter:blur(10px)}
+  14%  {opacity:1;transform:translateX(0);filter:blur(0)}
+  72%  {opacity:1;transform:translateX(0);filter:blur(0)}
+  86%  {opacity:0;transform:translateX(-38cqw);filter:blur(10px)}
+  100% {opacity:0;transform:translateX(-38cqw);filter:blur(10px)}
+}
+@media (prefers-reduced-motion:reduce){.fu-inner p{animation:none;opacity:1;filter:none;transform:none}}
