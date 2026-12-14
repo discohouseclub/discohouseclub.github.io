@@ -1500,3 +1500,8 @@ header{background:rgba(11,7,8,.5)}
 
 /* banner titles in normal case, not capitals */
 .slideinner h2{text-transform:none;letter-spacing:-.04em;line-height:.98;font-weight:800}
+
+/* homepage: follow-us card in the left column */
+.followpanel{overflow:hidden}
+.followcard{display:block;height:100%}
+.followcard img{display:block;width:100%;height:auto;border-radius:0}
