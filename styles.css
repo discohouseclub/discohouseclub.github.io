@@ -1502,7 +1502,8 @@ header{background:rgba(11,7,8,.5)}
 .slideinner h2{text-transform:none;letter-spacing:-.04em;line-height:.98;font-weight:800}
 
 /* homepage: follow-us card in the left column, built in CSS so it can animate.
-   Sized to the old Release of the Week panel height (about 1.39 x column width). */
+   Sized to the old Release of the Week panel height (about 1.39 x column width).
+   One 8s loop: each line enters in a staggered order, holds, then all lines exit. */
 .panels > .followpanel{align-self:start;overflow:hidden;padding:0}
 .followcard{
   display:block;position:relative;width:100%;aspect-ratio:1 / 1.39;container-type:inline-size;
@@ -1510,28 +1511,53 @@ header{background:rgba(11,7,8,.5)}
   color:#fff;text-decoration:none;overflow:hidden;
 }
 .fu-inner{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5cqw;padding:0 11cqw;text-align:center}
-.fu-inner > *{margin:0;white-space:nowrap;opacity:0;will-change:transform,filter,opacity;animation:fu-in 1.1s cubic-bezier(.16,.84,.24,1) both}
-.fu-logo{font-size:9.4cqw;line-height:1;letter-spacing:-.035em;font-weight:400;animation-delay:.1s}
+.fu-inner > *{margin:0;white-space:nowrap;opacity:0;will-change:transform,filter,opacity}
+.fu-logo{font-size:9.4cqw;line-height:1;letter-spacing:-.035em;font-weight:400}
 .fu-logo b{font-weight:800;letter-spacing:-.04em}
-.fu-rule{display:block;width:100%;height:1px;background:rgba(255,255,255,.5);transform-origin:center;animation:fu-rule 1.1s cubic-bezier(.16,.84,.24,1) .45s both;margin:-1cqw 0}
-.fu-follow{font-size:5.4cqw;line-height:1;font-weight:500;letter-spacing:.42em;padding-left:.42em;animation-delay:.6s}
-.fu-info{font-size:3.4cqw;line-height:1.3;font-weight:400;letter-spacing:.06em;color:rgba(255,255,255,.7);animation-delay:.8s}
-.fu-handle{font-size:4.2cqw;line-height:1;font-weight:600;letter-spacing:0;animation-delay:1s}
-/* the whole block drifts out, then the loop restarts */
-.fu-inner{animation:fu-out 8s cubic-bezier(.5,0,.75,0) 0s infinite}
-@keyframes fu-in{
-  from{opacity:0;transform:translateX(16cqw);filter:blur(8px)}
-  to  {opacity:1;transform:translateX(0);filter:blur(0)}
+.fu-rule{display:block;width:100%;height:1px;background:rgba(255,255,255,.5);margin:-1cqw 0;transform-origin:center}
+.fu-follow{font-size:5.4cqw;line-height:1;font-weight:500;letter-spacing:.42em;padding-left:.42em}
+.fu-info{font-size:3.4cqw;line-height:1.3;font-weight:400;letter-spacing:.06em;color:rgba(255,255,255,.7)}
+.fu-handle{font-size:4.2cqw;line-height:1;font-weight:600;letter-spacing:0}
+.fu-logo{animation:fu-k-logo 8s infinite}
+@keyframes fu-k-logo{
+  0%{opacity:0;transform:translateX(16cqw);filter:blur(8px);animation-timing-function:cubic-bezier(.16,.84,.24,1)}
+  0%{opacity:0;transform:translateX(16cqw);filter:blur(8px)}
+  12%{opacity:1;transform:translateX(0);filter:blur(0)}
+  84%{opacity:1;transform:translateX(0);filter:blur(0);animation-timing-function:cubic-bezier(.5,0,.75,0)}
+  92%,100%{opacity:0;transform:translateX(-16cqw);filter:blur(8px)}
 }
-@keyframes fu-rule{
-  from{transform:scaleX(0);opacity:0}
-  to  {transform:scaleX(1);opacity:1}
+.fu-rule{animation:fu-k-rule 8s infinite}
+@keyframes fu-k-rule{
+  0%{opacity:0;transform:scaleX(0)}
+  6%{opacity:0;transform:scaleX(0)}
+  18%{opacity:1;transform:scaleX(1)}
+  84%{opacity:1;transform:scaleX(1)}
+  92%,100%{opacity:0;transform:scaleX(0)}
 }
-@keyframes fu-out{
-  0%,78%{transform:translateX(0);filter:blur(0);opacity:1}
-  92%,100%{transform:translateX(-18cqw);filter:blur(8px);opacity:0}
+.fu-follow{animation:fu-k-follow 8s infinite}
+@keyframes fu-k-follow{
+  0%{opacity:0;transform:translateX(16cqw);filter:blur(8px);animation-timing-function:cubic-bezier(.16,.84,.24,1)}
+  10%{opacity:0;transform:translateX(16cqw);filter:blur(8px)}
+  22%{opacity:1;transform:translateX(0);filter:blur(0)}
+  84%{opacity:1;transform:translateX(0);filter:blur(0);animation-timing-function:cubic-bezier(.5,0,.75,0)}
+  92%,100%{opacity:0;transform:translateX(-16cqw);filter:blur(8px)}
+}
+.fu-info{animation:fu-k-info 8s infinite}
+@keyframes fu-k-info{
+  0%{opacity:0;transform:translateX(16cqw);filter:blur(8px);animation-timing-function:cubic-bezier(.16,.84,.24,1)}
+  14%{opacity:0;transform:translateX(16cqw);filter:blur(8px)}
+  26%{opacity:1;transform:translateX(0);filter:blur(0)}
+  84%{opacity:1;transform:translateX(0);filter:blur(0);animation-timing-function:cubic-bezier(.5,0,.75,0)}
+  92%,100%{opacity:0;transform:translateX(-16cqw);filter:blur(8px)}
+}
+.fu-handle{animation:fu-k-handle 8s infinite}
+@keyframes fu-k-handle{
+  0%{opacity:0;transform:translateX(16cqw);filter:blur(8px);animation-timing-function:cubic-bezier(.16,.84,.24,1)}
+  18%{opacity:0;transform:translateX(16cqw);filter:blur(8px)}
+  30%{opacity:1;transform:translateX(0);filter:blur(0)}
+  84%{opacity:1;transform:translateX(0);filter:blur(0);animation-timing-function:cubic-bezier(.5,0,.75,0)}
+  92%,100%{opacity:0;transform:translateX(-16cqw);filter:blur(8px)}
 }
 @media (prefers-reduced-motion:reduce){
-  .fu-inner,.fu-inner > *{animation:none;opacity:1;filter:none;transform:none}
-  .fu-rule{transform:none}
+  .fu-inner > *{animation:none !important;opacity:1;filter:none;transform:none}
 }
