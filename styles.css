@@ -1,4 +1,4 @@
-/* Disco House Club — shared styles */
+}/* Disco House Club — shared styles */
 
 :root{
   --bg:#0b0c10;
@@ -1584,3 +1584,11 @@ body.home .hero{width:100vw;max-width:none;margin-left:calc(50% - 50vw);border-r
 /* homepage banner: slightly bigger title and standfirst */
 body.home .slideinner h2{font-size:clamp(1.5rem,2.5vw,2.2rem)}
 body.home .slideinner p{font-size:clamp(0.98rem,1.15vw,1.1rem)}
+
+/* header: one row on desktop, logo on the left and links on the right */
+@media (min-width:901px){
+  .bar{flex-direction:row;justify-content:space-between;align-items:center;gap:24px;padding:14px 0}
+  .brandlink{justify-content:flex-start}
+  .brand-logo{height:30px}
+  nav#nav{justify-content:flex-end;flex-wrap:nowrap;gap:4px}
+}
