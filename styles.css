@@ -1613,3 +1613,15 @@ body.home .slideinner p{font-size:clamp(0.98rem,1.15vw,1.1rem)}
 
 /* homepage list: text and thumbnail sit at the top of each row, not centred */
 .hlist a{align-items:start}
+
+/* news and features index pages: three columns of image-led cards, matching the reference layout */
+.postgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 36px;justify-content:stretch}
+.pcard{display:block;color:var(--ink);text-decoration:none;min-width:0}
+.pthumb{display:block;aspect-ratio:4/3;border-radius:14px;background-size:cover;background-position:center;margin-bottom:16px;transition:transform .25s ease}
+.pcard:hover .pthumb{transform:translateY(-3px)}
+.pkick{display:block;font-size:.85rem;font-weight:600;color:var(--accent);margin-bottom:6px}
+.ptitle{margin:0 0 10px;font-size:1.3rem;font-weight:700;line-height:1.25;letter-spacing:-.015em}
+.pcard:hover .ptitle{color:var(--accent)}
+.pdate{display:block;font-size:.95rem;color:var(--dimmer)}
+@media(max-width:900px){.postgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 28px}}
+@media(max-width:600px){.postgrid{grid-template-columns:1fr;gap:40px}}
