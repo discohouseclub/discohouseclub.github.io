@@ -1562,3 +1562,9 @@ header{background:rgba(11,7,8,.5)}
 .hfeat .ftag{display:block;margin-top:18px;padding:0;border:0;border-radius:0;font-size:.78rem;font-weight:700;letter-spacing:.12em;color:var(--accent)}
 .hsec-grid{gap:32px}
 .hlist{max-width:560px;justify-self:start;width:100%}
+
+/* homepage sections: centre the block as one unit, so View all lines up with the list's right edge */
+.homesecs > .hsec{width:1125px;max-width:100%;margin:0 auto}
+.hsec-grid{grid-template-columns:533px minmax(0,1fr)}
+.hlist{max-width:none}
+@media(max-width:760px){.homesecs > .hsec{width:100%}}
