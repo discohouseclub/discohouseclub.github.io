@@ -6,7 +6,22 @@ description: "Get in touch with Disco House Club."
 <main class="wrap">
 <div class="phead"><h1>Contact</h1></div>
 <section class="about-body">
-  <p>Got a track, a press release, a question or a tip? Send it our way.</p>
-  <p class="contact-mail"><a href="mailto:contact@discohouseclub.com">contact@discohouseclub.com</a></p>
+  <p>Got a track, a press release, a question or a tip? Send it our way, or email <a href="mailto:contact@discohouseclub.com">contact@discohouseclub.com</a>.</p>
 </section>
+<form class="cform" id="cform">
+  <label class="cfield"><span>Name</span><input type="text" name="name" required autocomplete="name"></label>
+  <label class="cfield"><span>Email</span><input type="email" name="email" required autocomplete="email"></label>
+  <label class="cfield"><span>Subject</span><input type="text" name="subject"></label>
+  <label class="cfield"><span>Message</span><textarea name="message" rows="6" required></textarea></label>
+  <button class="cbtn" type="submit">Send message</button>
+</form>
+<script>
+document.getElementById('cform').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = this;
+  var subject = f.subject.value.trim() || 'Message from the website';
+  var body = 'Name: ' + f.name.value + '\nEmail: ' + f.email.value + '\n\n' + f.message.value;
+  window.location.href = 'mailto:contact@discohouseclub.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+});
+</script>
 </main>
