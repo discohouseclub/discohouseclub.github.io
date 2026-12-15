@@ -1568,3 +1568,8 @@ header{background:rgba(11,7,8,.5)}
 .hsec-grid{grid-template-columns:533px minmax(0,1fr)}
 .hlist{max-width:none}
 @media(max-width:760px){.homesecs > .hsec{width:100%}}
+
+/* homepage sections: more room below the banner, smaller headings, more space under them */
+.homesecs{margin-top:76px}
+.hsec-head h2{font-size:clamp(1.5rem,2.4vw,2rem)}
+.hsec-head{margin-bottom:38px}
