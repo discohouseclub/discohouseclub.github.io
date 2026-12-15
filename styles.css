@@ -1504,3 +1504,6 @@ header{background:rgba(11,7,8,.5)}
 /* homepage: Latest News and Latest Features share the row, one column each */
 .panels{grid-template-columns:1fr 1fr}
 @media(max-width:760px){.panels{grid-template-columns:1fr}}
+
+/* homepage: news and features panels match the height the Follow Us card had (about 361px) on desktop */
+@media(min-width:761px){.panels > .panel{min-height:361px}}
