@@ -1610,3 +1610,6 @@ body.home .slideinner p{font-size:clamp(0.98rem,1.15vw,1.1rem)}
 /* contact page: centre the form and its button */
 .cform{margin-left:auto;margin-right:auto}
 .cbtn{justify-self:center}
+
+/* homepage list: text and thumbnail sit at the top of each row, not centred */
+.hlist a{align-items:start}
