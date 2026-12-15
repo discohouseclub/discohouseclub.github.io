@@ -1577,6 +1577,6 @@ header{background:rgba(11,7,8,.5)}
 /* homepage banner: sits right under the header, full browser width, taller; less space above the news */
 body.home main.wrap{padding-top:0}
 body.home .dash{margin-top:0}
-body.home .hero{width:100vw;max-width:none;margin-left:calc(50% - 50vw);border-radius:0;border-left:0;border-right:0;min-height:clamp(440px,72vh,760px)}
+body.home .hero{width:100vw;max-width:none;margin-left:calc(50% - 50vw);border-radius:0;border-left:0;border-right:0;min-height:clamp(380px,58vh,640px)}
 .homesecs{margin-top:40px}
 @media(max-width:640px){body.home .hero{min-height:360px}}
