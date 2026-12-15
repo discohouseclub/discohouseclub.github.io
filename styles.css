@@ -1606,3 +1606,7 @@ body.home .slideinner p{font-size:clamp(0.98rem,1.15vw,1.1rem)}
 .cfield textarea{resize:vertical}
 .cbtn{justify-self:start;padding:.85rem 1.6rem;border:1px solid var(--ink);border-radius:8px;background:transparent;color:var(--ink);font:inherit;font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
 .cbtn:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+
+/* contact page: centre the form and its button */
+.cform{margin-left:auto;margin-right:auto}
+.cbtn{justify-self:center}
