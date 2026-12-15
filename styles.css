@@ -1505,5 +1505,27 @@ header{background:rgba(11,7,8,.5)}
 .panels{grid-template-columns:1fr 1fr}
 @media(max-width:760px){.panels{grid-template-columns:1fr}}
 
-/* homepage: news and features panels match the height the Follow Us card had (about 361px) on desktop */
-@media(min-width:761px){.panels > .panel{min-height:361px}}
+
+/* homepage: news and features sections, one featured story on the left and a list on the right */
+.homesecs{margin-top:34px;display:grid;gap:56px}
+.hsec-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.hsec-head h2{margin:0;display:flex;align-items:center;gap:12px;font-size:clamp(1.5rem,2.4vw,2rem);font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.hsec-head h2::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--accent);flex:none}
+.hsec-head a{font-size:.85rem;font-weight:600;color:var(--dim);letter-spacing:.02em;white-space:nowrap}
+.hsec-head a:hover{color:var(--ink)}
+.hsec-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:start}
+.hfeat{display:block;color:var(--ink);text-decoration:none}
+.hfeat .fthumb{display:block;aspect-ratio:4/3;background-size:cover;background-position:center;border-radius:8px;margin-bottom:18px}
+.ftag,.ltag{display:block;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.hfeat .ftitle{display:block;margin-top:10px;font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:700;line-height:1.12;letter-spacing:-.02em}
+.hfeat .fdek{display:block;margin-top:12px;color:var(--dim);font-size:1rem;line-height:1.55}
+.hfeat .fmeta{display:block;margin-top:14px;color:var(--dimmer);font-size:.82rem}
+.hfeat:hover .ftitle{color:var(--accent)}
+.hlist{border-top:2px solid var(--ink)}
+.hlist a{display:grid;grid-template-columns:1fr 104px;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.hlist a:last-child{border-bottom:0}
+.hlist .ltitle{display:block;margin-top:6px;font-size:1rem;font-weight:600;line-height:1.3}
+.hlist .lmeta{display:block;margin-top:6px;color:var(--dimmer);font-size:.78rem}
+.hlist .lthumb{display:block;aspect-ratio:4/3;background-size:cover;background-position:center;border-radius:6px}
+.hlist a:hover .ltitle{color:var(--accent)}
+@media(max-width:760px){.hsec-grid{grid-template-columns:1fr;gap:24px}}
