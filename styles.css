@@ -1596,3 +1596,13 @@ body.home .slideinner p{font-size:clamp(0.98rem,1.15vw,1.1rem)}
 /* contact page: email link */
 .contact-mail{margin-top:1.6rem;font-size:1.25rem;font-weight:600}
 .contact-mail a{color:var(--accent)}
+
+/* contact page: form boxes */
+.cform{margin-top:2rem;max-width:560px;display:grid;gap:16px}
+.cfield{display:grid;gap:6px}
+.cfield span{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.cfield input,.cfield textarea{width:100%;padding:.8rem .95rem;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:inherit;font-size:1rem}
+.cfield input:focus,.cfield textarea:focus{outline:none;border-color:var(--accent)}
+.cfield textarea{resize:vertical}
+.cbtn{justify-self:start;padding:.85rem 1.6rem;border:1px solid var(--ink);border-radius:8px;background:transparent;color:var(--ink);font:inherit;font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.cbtn:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
