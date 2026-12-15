@@ -1556,3 +1556,9 @@ header{background:rgba(11,7,8,.5)}
 .hlist .lmeta{display:inline;margin:0;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--dimmer)}
 .hlist .ltitle{font-size:1.2rem;font-weight:600;letter-spacing:-.015em;line-height:1.25;margin-top:8px}
 .hlist .lthumb{aspect-ratio:16/10}
+
+/* homepage sections: plain category label above the featured title (no outline),
+   and a closer, shorter gap between the featured story and the list */
+.hfeat .ftag{display:block;margin-top:18px;padding:0;border:0;border-radius:0;font-size:.78rem;font-weight:700;letter-spacing:.12em;color:var(--accent)}
+.hsec-grid{gap:32px}
+.hlist{max-width:560px;justify-self:start;width:100%}
