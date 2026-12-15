@@ -16,23 +16,45 @@ description: "Disco House Club: music and stories for Disco House, Filter House,
   </div>
 </div>
 
-<div class="panels">
-  <section class="panel">
-    <div class="panelhead"><h3>Latest news</h3></div>
-    <div class="rows">
-    {% assign shown = 0 %}{% for post in site.posts %}{% if post.section == "News" and shown < 4 %}{% assign shown = shown | plus: 1 %}
-      <a class="row" href="{{ post.url }}"><div class="main"><div class="t">{{ post.title }}</div></div><span class="r">{{ post.date | date: "%B %-d, %Y" }}</span></a>
+<div class="homesecs">
+<section class="hsec">
+  <div class="hsec-head"><h2>Latest news</h2><a href="news.html">View all &rarr;</a></div>
+  <div class="hsec-grid">
+    {% assign f = 0 %}{% for post in site.posts %}{% if post.section == "News" and f == 0 %}{% assign f = 1 %}
+    <a class="hfeat" href="{{ post.url }}">
+      <span class="fthumb" style="{{ post.thumb_style }}"></span>
+      <span class="ftag">News</span>
+      <span class="ftitle">{{ post.title }}</span>
+      <span class="fdek">{{ post.standfirst }}</span>
+      <span class="fmeta">{{ post.date | date: "%B %-d, %Y" }}</span>
+    </a>
     {% endif %}{% endfor %}
+    <div class="hlist">
+    {% assign shown = 0 %}{% assign skipped = 0 %}{% for post in site.posts %}{% if post.section == "News" %}{% if skipped == 0 %}{% assign skipped = 1 %}{% else %}{% if shown < 4 %}{% assign shown = shown | plus: 1 %}
+      <a href="{{ post.url }}"><div><span class="ltag">News</span><span class="ltitle">{{ post.title }}</span><span class="lmeta">{{ post.date | date: "%B %-d, %Y" }}</span></div><span class="lthumb" style="{{ post.thumb_style }}"></span></a>
+    {% endif %}{% endif %}{% endif %}{% endfor %}
     </div>
-  </section>
-  <section class="panel">
-    <div class="panelhead"><h3>Latest features</h3></div>
-    <div class="rows">
-    {% assign shown = 0 %}{% for post in site.posts %}{% if post.section == "Features" and shown < 4 %}{% assign shown = shown | plus: 1 %}
-      <a class="row" href="{{ post.url }}"><div class="main"><div class="t">{{ post.title }}</div></div><span class="r">{{ post.date | date: "%B %-d, %Y" }}</span></a>
+  </div>
+</section>
+<section class="hsec">
+  <div class="hsec-head"><h2>Latest features</h2><a href="features.html">View all &rarr;</a></div>
+  <div class="hsec-grid">
+    {% assign f = 0 %}{% for post in site.posts %}{% if post.section == "Features" and f == 0 %}{% assign f = 1 %}
+    <a class="hfeat" href="{{ post.url }}">
+      <span class="fthumb" style="{{ post.thumb_style }}"></span>
+      <span class="ftag">Features</span>
+      <span class="ftitle">{{ post.title }}</span>
+      <span class="fdek">{{ post.standfirst }}</span>
+      <span class="fmeta">{{ post.date | date: "%B %-d, %Y" }}</span>
+    </a>
     {% endif %}{% endfor %}
+    <div class="hlist">
+    {% assign shown = 0 %}{% assign skipped = 0 %}{% for post in site.posts %}{% if post.section == "Features" %}{% if skipped == 0 %}{% assign skipped = 1 %}{% else %}{% if shown < 4 %}{% assign shown = shown | plus: 1 %}
+      <a href="{{ post.url }}"><div><span class="ltag">Features</span><span class="ltitle">{{ post.title }}</span><span class="lmeta">{{ post.date | date: "%B %-d, %Y" }}</span></div><span class="lthumb" style="{{ post.thumb_style }}"></span></a>
+    {% endif %}{% endif %}{% endif %}{% endfor %}
     </div>
-  </section>
+  </div>
+</section>
 </div>
 
 </main>
