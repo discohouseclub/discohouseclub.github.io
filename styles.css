@@ -1535,3 +1535,8 @@ header{background:rgba(11,7,8,.5)}
 @media(max-width:760px){.hfeat .fthumb{height:auto;width:100%}}
 .hlist a{grid-template-columns:1fr 88px}
 .hlist .lthumb{aspect-ratio:4/3}
+
+/* homepage sections: featured story is as wide as its 16:9 image, with the list beside it */
+.hsec-grid{grid-template-columns:533px minmax(0,1fr);gap:48px}
+.hfeat{width:533px;max-width:100%}
+@media(max-width:760px){.hsec-grid{grid-template-columns:minmax(0,1fr)}.hfeat{width:100%}}
