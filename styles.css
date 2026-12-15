@@ -1540,3 +1540,19 @@ header{background:rgba(11,7,8,.5)}
 .hsec-grid{grid-template-columns:533px minmax(0,1fr);gap:48px}
 .hfeat{width:533px;max-width:100%}
 @media(max-width:760px){.hsec-grid{grid-template-columns:minmax(0,1fr)}.hfeat{width:100%}}
+
+/* homepage sections, matched to the reference layout: no dot, heading in normal case,
+   outlined category tag under the featured image, category and date on one line in the list */
+.hsec-head h2{text-transform:none;font-size:clamp(2rem,3.6vw,2.9rem);font-weight:700;letter-spacing:-.03em;line-height:1}
+.hsec-head h2::before{display:none}
+.hsec-head a{font-size:1rem;font-weight:600;color:var(--ink)}
+.hfeat .ftag{display:inline-block;margin-top:18px;padding:.42rem .75rem;border:1px solid var(--accent);border-radius:4px;color:var(--accent);font-size:.78rem;font-weight:600;letter-spacing:.1em}
+.hfeat .ftitle{font-size:clamp(1.8rem,3vw,2.4rem);font-weight:700;letter-spacing:-.03em;line-height:1.08}
+.hfeat .fdek{font-size:1.1rem;line-height:1.5;color:var(--dim)}
+.hfeat .fmeta{font-size:.95rem}
+.hlist a{grid-template-columns:minmax(0,1fr) 176px;gap:22px;padding:22px 0}
+.hlist .lkicker{display:flex;flex-wrap:wrap;gap:0 .45em;align-items:baseline}
+.hlist .ltag{display:inline;font-size:.8rem;letter-spacing:.06em;color:var(--accent)}
+.hlist .lmeta{display:inline;margin:0;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--dimmer)}
+.hlist .ltitle{font-size:1.2rem;font-weight:600;letter-spacing:-.015em;line-height:1.25;margin-top:8px}
+.hlist .lthumb{aspect-ratio:16/10}
