@@ -1630,3 +1630,6 @@ body.home .slideinner p{font-size:clamp(0.98rem,1.15vw,1.1rem)}
 .cnote{margin:0;font-size:.95rem;color:var(--accent);min-height:1.4em}
 .cnote.bad{color:#ff8a8a}
 .cbtn:disabled{opacity:.5;cursor:default}
+
+/* match the gap above the send button to the gap between the fields */
+.cform .cbtn{margin-top:8px}
