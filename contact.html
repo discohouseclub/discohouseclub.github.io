@@ -8,20 +8,45 @@ description: "Get in touch with Disco House Club."
 <section class="about-body">
   <p>Got a track, a press release, a question or a tip? Send it our way, or email <a href="mailto:contact@discohouseclub.com">contact@discohouseclub.com</a>.</p>
 </section>
-<form class="cform" id="cform">
+<form class="cform" id="cform" action="https://splitforms.com/api/submit" method="POST">
+  <input type="hidden" name="access_key" value="2d71b7ef-d5d0-408d-a14b-132b62308f22">
+  <input type="hidden" name="_subject" value="New message from discohouseclub.com">
+  <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
   <label class="cfield"><span>Name</span><input type="text" name="name" required autocomplete="name"></label>
   <label class="cfield"><span>Email</span><input type="email" name="email" required autocomplete="email"></label>
   <label class="cfield"><span>Subject</span><input type="text" name="subject"></label>
   <label class="cfield"><span>Message</span><textarea name="message" rows="6" required></textarea></label>
   <button class="cbtn" type="submit">Send message</button>
+  <p class="cnote" id="cnote" role="status" aria-live="polite"></p>
 </form>
 <script>
-document.getElementById('cform').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var f = this;
-  var subject = f.subject.value.trim() || 'Message from the website';
-  var body = 'Name: ' + f.name.value + '\nEmail: ' + f.email.value + '\n\n' + f.message.value;
-  window.location.href = 'mailto:contact@discohouseclub.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-});
+(function () {
+  var form = document.getElementById('cform');
+  var note = document.getElementById('cnote');
+  var button = form.querySelector('button');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (form.querySelector('[name="_gotcha"]').value) return;
+    button.disabled = true;
+    note.textContent = 'Sending...';
+    note.className = 'cnote';
+    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (res) {
+        if (res.ok) {
+          form.reset();
+          note.textContent = 'Thanks, your message has been sent.';
+        } else {
+          note.textContent = 'Something went wrong. Please email contact@discohouseclub.com instead.';
+          note.className = 'cnote bad';
+        }
+      })
+      .catch(function () {
+        note.textContent = 'Something went wrong. Please email contact@discohouseclub.com instead.';
+        note.className = 'cnote bad';
+      })
+      .then(function () { button.disabled = false; });
+  });
+})();
 </script>
 </main>
