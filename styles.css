@@ -1625,3 +1625,8 @@ body.home .slideinner p{font-size:clamp(0.98rem,1.15vw,1.1rem)}
 .pdate{display:block;font-size:.95rem;color:var(--dimmer)}
 @media(max-width:900px){.postgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 28px}}
 @media(max-width:600px){.postgrid{grid-template-columns:1fr;gap:40px}}
+
+/* contact form status message */
+.cnote{margin:0;font-size:.95rem;color:var(--accent);min-height:1.4em}
+.cnote.bad{color:#ff8a8a}
+.cbtn:disabled{opacity:.5;cursor:default}
