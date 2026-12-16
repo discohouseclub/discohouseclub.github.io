@@ -31,13 +31,13 @@ description: "Get in touch with Disco House Club."
     note.textContent = 'Sending...';
     note.className = 'cnote';
     fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, status: r.status, d: d }; }); })
       .then(function (res) {
         if (res.ok) {
           form.reset();
           note.textContent = 'Thanks, your message has been sent.';
         } else {
-          note.textContent = 'Something went wrong. Please email contact@discohouseclub.com instead.';
+          note.textContent = 'Something went wrong (' + (res.d.error || ('HTTP ' + res.status)) + '). Please email contact@discohouseclub.com instead.';
           note.className = 'cnote bad';
         }
       })
