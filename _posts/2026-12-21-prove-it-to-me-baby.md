@@ -4,7 +4,7 @@ title: "Dynamique Wants You to Prove It to Him"
 date: 2026-12-21 01:24:51 +0000
 section: "Features"
 standfirst: "Disco house favorite Dynamique pairs the instrumental of Chic's "My Forbidden Lover" with fresh original vocals on "Prove It To Me Baby," out now."
-description: "'Prove It To Me Baby' by Dynamique, released December 17th, reimagines Chic's "My Forbidden Lover" for a dancefloor-ready disco house anthem."
+description: "Prove It To Me Baby by Dynamique, released December 17th, reimagines Chic's "My Forbidden Lover" for a dancefloor-ready disco house anthem."
 thumb_style: "background-image:url(images/proveit.jpeg);"
 hero_style: "background-image:url(images/proveit.jpeg);"
 # Optional: embed a YouTube video instead of the hero image. Use only the video ID.
