@@ -6,8 +6,7 @@ section: "Features"
 standfirst: "Wh0 & Sam Frandisco team up with Crystal Waters for a feel-good reimagining of 'Gypsy Woman (She's Homeless)'."
 description: "'Ready For It' by Wh0, Sam Frandisco and Crystal Waters, released November 20th, reworks Crystal Waters' House classic 'Gypsy Woman (She's Homeless)' for a new generation of clubbers."
 thumb_style: "background-image:url(images/ready-for-it.webp);"
-youtube: "ufm5I5SyQB0"
-button_text: "View release"
+button_text: "Listen"
 button_url: "https://www.beatport.com/release/ready-for-it/7647297"
 ---
 House music royalty collided on November 20th, when Wh0 and Sam Frandisco teamed up with iconic vocalist Crystal Waters on "Ready For It", a collaboration that bridges generations of dance music.
