@@ -19,31 +19,25 @@ html,body{margin:0;height:100%;background:#0b0b0c;color:#fff;font-family:'Plus J
 @keyframes d2{0%{transform:translate(0,0)}50%{transform:translate(-9vw,4vh)}100%{transform:translate(0,0)}}
 @keyframes d3{0%{transform:translate(0,0)}50%{transform:translate(-5vw,-12vh)}100%{transform:translate(0,0)}}
 main{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
-.kick{margin:0;font-size:clamp(.7rem,1.3vw,1.05rem);font-weight:300;letter-spacing:.5em;text-transform:uppercase}
-.title{margin:.6rem 0 0;font-size:clamp(1.6rem,3.6vw,3.4rem);font-weight:800;letter-spacing:-.01em;text-transform:uppercase;line-height:1.1}
-.count{display:flex;gap:clamp(18px,4vw,56px);margin-top:clamp(2.5rem,6vw,4.5rem)}
+.count{display:flex;gap:clamp(18px,4vw,56px)}
 .unit{min-width:4.2ch}
-.num{display:block;font-size:clamp(2.6rem,8vw,7rem);font-weight:300;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em}
-.lbl{display:block;margin-top:.7rem;font-size:clamp(.65rem,1vw,.85rem);font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.7)}
-.when{margin:clamp(2.5rem,6vw,4.5rem) 0 0;font-size:clamp(.7rem,1.1vw,.9rem);font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.75)}
-.live .count,.live .when.cd{display:none}
+.num{display:block;font-size:clamp(2.6rem,8vw,7rem);font-weight:800;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em}
+.lbl{display:block;margin-top:.7rem;font-size:clamp(.65rem,1vw,.85rem);font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.live .count{display:none}
 .live .open{display:block}
-.open{display:none;margin:clamp(2.5rem,6vw,4.5rem) 0 0;font-size:clamp(1.2rem,2.4vw,2rem);font-weight:800;letter-spacing:.02em;text-transform:uppercase}
+.open{display:none;margin:0;font-size:clamp(1.2rem,2.4vw,2rem);font-weight:800;letter-spacing:.02em;text-transform:uppercase}
 @media (prefers-reduced-motion:reduce){.blob{animation:none}}
 </style>
 </head>
 <body>
 <div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
 <main id="page">
-  <p class="kick">Opening soon</p>
-  <h1 class="title">Disco House Club</h1>
   <div class="count" id="count" aria-live="off">
     <div class="unit"><span class="num" id="d">--</span><span class="lbl">Days</span></div>
     <div class="unit"><span class="num" id="h">--</span><span class="lbl">Hours</span></div>
     <div class="unit"><span class="num" id="m">--</span><span class="lbl">Minutes</span></div>
     <div class="unit"><span class="num" id="s">--</span><span class="lbl">Seconds</span></div>
   </div>
-  <p class="when cd">23 December 2026, 14:00 UTC</p>
   <p class="open">We are live</p>
 </main>
 <script>
