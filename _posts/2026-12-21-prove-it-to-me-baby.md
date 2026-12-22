@@ -10,7 +10,7 @@ hero_style: "background-image:url(images/proveit.jpeg);"
 # Optional: embed a YouTube video instead of the hero image. Use only the video ID.
 # youtube: "dQw4w9WgXcQ"
 # Optional: a button at the bottom of the post. Both lines are optional.
-button_text: "View release"
+button_text: "Listen"
 button_url: "https://www.beatport.com/release/prove-it-to-me-baby-extended-mix/7739823"
 ---
 Disco house favorite Dynamique is back with "Prove It To Me Baby". It's built on the instrumental of Chic's 1979 Disco gem "My Forbidden Lover" written and produced by Nile Rodgers and Bernard Edwards, and topped with brand new, original vocals.
