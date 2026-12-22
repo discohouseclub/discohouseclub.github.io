@@ -1681,3 +1681,8 @@ body.home .slideinner p{font-size:clamp(0.98rem,1.15vw,1.1rem)}
 .rgrid .rartist{margin:0 !important;line-height:1.2}
 .rgrid .rtitle{margin:6px 0 0 !important}
 .rgrid .rlabel{margin:6px 0 0 !important}
+
+/* launch playlist: save on spotify button */
+.pspot{text-align:center;margin:2.5rem 0 0}
+.pspotbtn{display:inline-block;padding:.85rem 1.6rem;border-radius:8px;border:1px solid rgba(255,255,255,.6);color:var(--ink);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:background .25s,border-color .25s,color .25s}
+.pspotbtn:hover{background:rgba(232,25,127,.18);border-color:#e8197f;color:var(--ink)}
