@@ -1670,3 +1670,9 @@ body.home .slideinner p{font-size:clamp(0.98rem,1.15vw,1.1rem)}
 .rgrid{margin-top:1.5rem}
 .rtitle{margin-top:2px}
 .rlabel{margin-top:4px}
+
+/* launch playlist: equal spacing from artist to title and title to label */
+.rgrid .rartist,.rgrid .rtitle,.rgrid .rlabel{margin-left:0;margin-right:0}
+.rgrid .rartist{margin-top:0;margin-bottom:0;line-height:1.2}
+.rgrid .rtitle{margin-top:6px;margin-bottom:0;line-height:1.25}
+.rgrid .rlabel{margin-top:6px;margin-bottom:0;line-height:1.3}
