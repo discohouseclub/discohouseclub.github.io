@@ -3,11 +3,12 @@ layout: "default"
 body_class: "home"
 description: "Disco House Club: music and stories for Disco House, Filter House, Funky House and French House."
 ---
-<div class="intro" id="intro" aria-hidden="true">
-  <div class="ibg"><span class="ib ib1"></span><span class="ib ib2"></span><span class="ib ib3"></span></div>
+<div class="intro" id="intro" aria-hidden="false">
+  <div class="ibg"><span class="ib ib1"></span><span class="ib ib2"></span></div>
   <div class="itext">
     <p class="iline1">Welcome to the</p>
-    <p class="iline2">Disco House Club!</p>
+    <p class="iline2"><b>Disco House</b> Club<span class="ibang">!</span></p>
+    <button class="ienter" id="ienter" type="button">Enter</button>
   </div>
 </div>
 <script>
@@ -17,26 +18,26 @@ description: "Disco House Club: music and stories for Disco House, Filter House,
   var END = new Date('2027-01-07T23:59:59-03:00');
   var el = document.getElementById('intro');
   if (!el) return;
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var seen = false;
   try { seen = sessionStorage.getItem('dhcIntroSeen') === '1'; } catch (e) {}
-  if (new Date() > END || seen || reduce) { el.style.display = 'none'; return; }
+  if (new Date() > END || seen) { el.style.display = 'none'; return; }
 
   document.documentElement.classList.add('intro-on');
   var done = false;
-  function finish() {
+  function enter() {
     if (done) return;
     done = true;
     try { sessionStorage.setItem('dhcIntroSeen', '1'); } catch (e) {}
     el.classList.add('out');
+    document.removeEventListener('keydown', onKey);
     setTimeout(function () {
       el.style.display = 'none';
       document.documentElement.classList.remove('intro-on');
-    }, 1000);
+    }, 1300);
   }
-  el.addEventListener('click', finish);
-  document.addEventListener('keydown', finish, { once: true });
-  setTimeout(finish, 4600);
+  function onKey(e) { if (e.key === 'Enter') enter(); }
+  document.getElementById('ienter').addEventListener('click', enter);
+  document.addEventListener('keydown', onKey);
 })();
 </script>
 <main class="wrap">
