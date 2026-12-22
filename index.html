@@ -9,7 +9,7 @@ description: "Disco House Club: music and stories for Disco House, Filter House,
   {% for post in site.posts limit:4 %}
     <div class="slide{% if forloop.first %} on{% endif %}">
       <span class="slidebg" style="{{ post.thumb_style }}"></span>
-      <div class="slideinner"><h2><a class="herotitle" href="{{ post.url }}">{{ post.title }}</a></h2><p>{{ post.standfirst }}</p></div>
+      <div class="slideinner"><h2><a class="herotitle" href="{{ post.url }}">{{ post.title }}</a></h2><p>{{ post.standfirst }}</p><time class="sdate" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time></div>
     </div>
   {% endfor %}
     <div class="dots">{% for post in site.posts limit:4 %}<button class="dot{% if forloop.first %} on{% endif %}" data-i="{{ forloop.index0 }}" aria-label="Slide {{ forloop.index }}"></button>{% endfor %}</div>
@@ -57,5 +57,24 @@ description: "Disco House Club: music and stories for Disco House, Filter House,
 </section>
 </div>
 
+<script>
+(function () {
+  var units = [[31536000, 'YEAR'], [2592000, 'MONTH'], [604800, 'WEEK'], [86400, 'DAY'], [3600, 'HOUR'], [60, 'MINUTE']];
+  document.querySelectorAll('time.sdate').forEach(function (el) {
+    var then = new Date(el.getAttribute('datetime'));
+    var secs = Math.floor((Date.now() - then.getTime()) / 1000);
+    if (isNaN(secs) || secs < 0) return;
+    if (secs < 60) { el.textContent = 'JUST NOW'; return; }
+    for (var i = 0; i < units.length; i++) {
+      var n = Math.floor(secs / units[i][0]);
+      if (n >= 1) {
+        if (units[i][1] === 'WEEK' || units[i][1] === 'MONTH' || units[i][1] === 'YEAR') break;
+        el.textContent = n + ' ' + units[i][1] + (n === 1 ? '' : 'S') + ' AGO';
+        return;
+      }
+    }
+  });
+})();
+</script>
 </main>
 
