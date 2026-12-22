@@ -1664,3 +1664,9 @@ body.home .slideinner p{font-size:clamp(0.98rem,1.15vw,1.1rem)}
 .rlabel{margin:6px 0 0;font-size:.85rem;color:var(--dimmer)}
 @media(max-width:640px){.rgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.rcard{grid-template-columns:104px minmax(0,1fr)}.rart img{width:104px;height:104px}}
+
+/* launch playlist: tighter spacing */
+.phead + .about-body{margin-top:-14px}
+.rgrid{margin-top:1.5rem}
+.rtitle{margin-top:2px}
+.rlabel{margin-top:4px}
